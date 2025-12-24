@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>itz_ikerxcs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+
+body{
+min-height:100vh;
+background:url("https://uploads.onecompiler.io/448ghbvww/448gh8c98/1000011218.jpg") center/cover fixed;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+max-width:390px;
+width:100%;
+background:rgba(10,10,20,.85);
+backdrop-filter:blur(8px);
+border-radius:25px;
+padding:30px 20px;
+text-align:center;
+animation:rgbGlow 6s linear infinite;
+}
+
+@keyframes rgbGlow{
+0%{box-shadow:0 0 25px #00f7ff}
+33%{box-shadow:0 0 25px #ff00ff}
+66%{box-shadow:0 0 25px #00ff88}
+100%{box-shadow:0 0 25px #00f7ff}
+}
+
+.profile img{
+width:120px;height:120px;border-radius:50%;
+border:3px solid #00f7ff;
+box-shadow:0 0 20px #00f7ff;
+margin-bottom:15px;
+}
+
+.username{
+color:#fff;font-size:20px;font-weight:bold;
+text-shadow:0 0 10px #00f7ff;
+margin-bottom:20px;
+}
+
+.menu{
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+.menu a{text-decoration:none}
+
+.btn{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+padding:14px;
+border-radius:30px;
+background:linear-gradient(135deg,#6a00ff,#00f7ff);
+color:#fff;
+font-weight:bold;
+box-shadow:0 0 15px rgba(0,247,255,.6);
+transition:.25s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 30px rgba(0,247,255,.9);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="profile">
+<img src="https://uploads.onecompiler.io/448ghbvww/448gh8c98/1000011219.jpg">
+</div>
+
+<div class="username">@itz_ikerxcs</div>
+
+<div class="menu">
+
+<a href="https://www.tiktok.com/@..iker_7?_r=1&_t=ZS-92TjYOJgLBt" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fab fa-tiktok"></i> TikTok</div></a>
+
+<a href="https://x.com/Itz_ikerxcs" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fab fa-x-twitter"></i> Twitter (X)</div></a>
+
+<a href="https://www.instagram.com/itz_ikerxcs?igsh=NnlmM2I4ejF1ZXQ4" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fab fa-instagram"></i> Instagram</div></a>
+
+<a href="https://open.spotify.com/user/31y324ujvrti6q3qn7r3snarhmbu" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fab fa-spotify"></i> Spotify</div></a>
+
+<a href="https://www.xbox.com/play/user/Iker7v7" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fab fa-xbox"></i> Xbox</div></a>
+
+<a href="https://www.roblox.com/share?code=c37ac92cb3bbdf42952919b6041f3dae&type=Profile" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fas fa-gamepad"></i> Roblox</div></a>
+
+<a href="https://link.clashroyale.com/invite/friend/es?tag=CP2RJLR8U&token=be4zeebp&platform=android" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fas fa-crown"></i> Clash Royale</div></a>
+
+<a href="https://link.clashroyale.com/invite/friend/es?tag=VLJLGRG9Q&token=wfayeent&platform=android" onclick="vibe()" target="_blank">
+<div class="btn"><i class="fas fa-crown"></i> Clash Royale 2</div></a>
+
+</div>
+</div>
+
+<script>
+function vibe(){
+if(navigator.vibrate){
+navigator.vibrate(50);
+}
+}
+</script>
+
+</body>
+</html>
